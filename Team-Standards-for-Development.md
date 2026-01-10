@@ -10,6 +10,12 @@ For synchronous communication, we meet through Teams or Zoom when necessary. The
 
 **Branching & Release**
 
+The main branch will stay stable and working. New features and fixes should be done in separate branches and merged using pull requests.Early releases will be tied to sprint demos and milestones rather than formal version numbers.
+
 **Coding Review**
 
+All changes should go through pull requests. At least one teammate should review the code before it is merged. Reviews will focus on whether the code works, is readable, and fits with the rest of the project.
+
 **CI/CD**
+
+Developers are expected to make sure their changes run locally before submitting. GitHub Actions may be added later to help with basic checks or testing as the project grows.
