@@ -23,6 +23,7 @@ What Sucess Looks Like:
 * Adopted animals are removed or hidden from the active listings
 
 References
+
 [1]	S. E. Smith, “America’s Animal Shelters Are Overwhelmed. Pets–and Staff–Are at Breaking Point - Economic Hardship Reporting Project,” Economic Hardship Reporting Project, Apr. 17, 2024. Available: https://economichardship.org/2024/04/americas-animal-shelters-are-overwhelmed-pets-and-staff-are-at-breaking-point/
 [2]	M. Sadek, “Undervalued and Underfunded: The Quiet Crisis Facing Animal Shelters - Valley Humane Society,” Valley Humane Society, Jul. 08, 2025. Available: https://valleyhumane.org/blog/undervalued-and-underfunded-the-quiet-crisis-facing-animal-shelters/
 [3]	C. G. Luescher, M. Medlock, “The effects of training and environmental changes on adoption rates of shelter dogs,” Applied Animal Behaviour Science, vol. 117, no. 1-2, pp. 63–68, 2009. Available: https://www.sciencedirect.com/science/article/abs/pii/S0168159108003080
