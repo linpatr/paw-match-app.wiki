@@ -6,7 +6,7 @@ For synchronous communication, we meet through Teams or Zoom when necessary. The
 
 **Coding Standards**
 
-**Testing Plan & How to Run Tests **
+**Testing Plan & How to Run Tests**
 
 **Branching & Release**
 
