@@ -174,7 +174,9 @@ The settings interface will be accessible through the user account menu. The fro
 | saved_animal_updates | boolean                                  | Availability changes                           |
 | reminders          | boolean                                    | Reminders (for example to respond to a pending message) |
 | digest_frequency   | enum(immediately, daily, weekly, monthly, none) | Frequency of summary digests               |
-| digest_last_sent   | timestamp                                  | Tracks when the last digest was sent to the user |
+| digest_last_sent   | datetime | Tracks when the last digest was sent to the user |
+| created at | datetime | Tracks when the preference table has been set up |
+| updated_at    | datetime | Tracks when the user last updated their preferences |
 
 # Viewing Feed of Animal Posts
 The Animal Feed provides a chronological list of animal-related posts that users can browse in order to stay informed about new or updated pets. This feed supports overall engagement by giving adopters a simple way to see recently added animals, important updates from shelters, or posts that match their interests.
@@ -191,18 +193,54 @@ The content includes newly added animals, changes to animal status, and optional
 | AnimalPost Model     | Standardizes each post into a consistent format                                  | Data row from database | Structured post used by UI   |
 | FeedView             | Renders the posts as a clean list for the user                                   | JSON list of posts | User visible feed                |
 
+### Figure 11. Animal Feed Data Model
+
+Shelters may post updates on their profiles. The updates are stored in shelter_posts table and are added to the feed table.
+
+### Figure 12. Shelter Posts Data Model
+
+### shelter_posts
+
+| Field        | Type        | Description                                                     |
+|--------------|-------------|-----------------------------------------------------------------|
+| post_id      | UUID        | Unique identifier for the shelter post                          |
+| shelter_id   | UUID        | Shelter that created the post                                   |
+| pet_id       | UUID        | Related animal, if the post is associated with a specific pet   |
+| post_type    | varchar(30) | Category of post (e.g., general, adoption update, event)        |
+| post_title   | varchar(255)| Title of the post                                               |
+| post_body    | text        | Main content of the post                                        |
+| published_at | timestamp   | Time the post was published                                     |
+| created_at   | timestamp   | Time the post record was created                                |
+| updated_at   | timestamp   | Time the post was last updated                                  |
+
+
 # Saving and Favoring Behavior
 Users can save animals to review them later. Saved animals directly influence notifications, recommendations, and the feed.
-The system includes a SavedAnimals table that links a user to one or more animals. When a saved animal changes status (for example, adoption pending or no longer available), an event is published to trigger a notification. The recommendation feed will have a special icon to indicate the news item is about a favored animal.
+The system includes a favorited_animals table that links a user to one or more animals. When a saved animal changes status (for example, adoption pending or no longer available), an event is published to trigger a notification. The recommendation feed will have a special icon to indicate the news item is about a favored animal.
 The interface provides a Save button on animal detail views. Saved animals appear on a personalized Saved tab accessible from the main navigation.
 
-### Figure 9. Saved animals data model.
+### Figure 13. Saved animals data model.
 
-| Field     | Type      | Description             |
-|----------|-----------|-------------------------|
-| user_id   | UUID      | Owner of the saved list |
-| animal_id | UUID      | Saved animal identifier |
-| saved_at  | timestamp | Time saved              |
+| Field       | Type        | Description                                                     |
+|-------------|-------------|-----------------------------------------------------------------|
+| id          | UUID        | Unique identifier for the animal post                          |
+| event_type  | varchar(50) | Type of event represented (e.g., adoption, update, milestone) |
+| shelter_id  | UUID        | Shelter associated with the post                               |
+| pet_id      | UUID        | Animal associated with the post (nullable)                     |
+| post_id     | UUID        | Related post identifier for linking to other feed items        |
+| payload     | JSON        | Additional structured data related to the post                 |
+| created_at  | timestamp   | Time the post was created                                      |
 
+Similarly, the shelter_follows table tracks which shelters a user is following. This feature will enable the feed to only display the updates for shelters the user is interested in.
+
+### Figure 14. Shelter Follows Table.
+
+### shelter_follows
+
+| Field      | Type      | Description                                   |
+|------------|-----------|-----------------------------------------------|
+| user_id    | UUID      | User who is following the shelter             |
+| shelter_id | UUID      | Shelter being followed                        |
+| created_at | timestamp | Time the follow relationship was created      |
 
 
