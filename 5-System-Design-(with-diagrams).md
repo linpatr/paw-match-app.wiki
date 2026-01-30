@@ -199,8 +199,6 @@ Shelters may post updates on their profiles. The updates are stored in shelter_p
 
 ### Figure 12. Shelter Posts Data Model
 
-### shelter_posts
-
 | Field        | Type        | Description                                                     |
 |--------------|-------------|-----------------------------------------------------------------|
 | post_id      | UUID        | Unique identifier for the shelter post                          |
@@ -234,8 +232,6 @@ The interface provides a Save button on animal detail views. Saved animals appea
 Similarly, the shelter_follows table tracks which shelters a user is following. This feature will enable the feed to only display the updates for shelters the user is interested in.
 
 ### Figure 14. Shelter Follows Table.
-
-### shelter_follows
 
 | Field      | Type      | Description                                   |
 |------------|-----------|-----------------------------------------------|
