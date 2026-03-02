@@ -212,6 +212,24 @@ Shelters may post updates on their profiles. The updates are stored in shelter_p
 | updated_at   | timestamp   | Time the post was last updated                                  |
 
 
+## Feed Event Triggers
+
+The following shelter actions automatically create entries in the activity feed (`feed_events` table):
+
+| Action | `event_type` |
+|---|---|
+| Shelter admin creates a pet | `new_pet` |
+| Pet status updated to **adopted** | `adoption_event` |
+| Pet status updated to **available** | `status_change` |
+| Shelter post published (on create or via publish patch) | `shelter_post` |
+
+Adopter actions (favoriting, following a shelter) do **not** appear in the feed. Shelter creation does **not** appear in the feed.
+
+Each event stores a `payload` JSON column with `{ title, body, primaryPhotoUrl }` used by the frontend feed display.
+
+Feed event creation is fire-and-forget — a failure to write the event never breaks the primary action (pet creation, status update, etc.).
+
+
 # Saving and Favoring Behavior
 Users can save animals to review them later. Saved animals directly influence notifications, recommendations, and the feed.
 The system includes a favorited_animals table that links a user to one or more animals. When a saved animal changes status (for example, adoption pending or no longer available), an event is published to trigger a notification. The recommendation feed will have a special icon to indicate the news item is about a favored animal.
