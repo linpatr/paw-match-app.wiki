@@ -48,3 +48,6 @@ npm test
 Notes:
 - The reset scripts drop and recreate the target database (destructive).
 - Use `127.0.0.1` instead of `localhost` to force TCP.
+
+## Frontend Folder Set Up
+
