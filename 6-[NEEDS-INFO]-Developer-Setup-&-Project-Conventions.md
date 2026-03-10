@@ -51,3 +51,8 @@ Notes:
 
 ## Frontend Folder Set Up
 
+1) Open a console and, from ```paw-match-app```, navigate to the frontend folder via ```cd frontend```.
+
+2) Run ```npm install``` to install required dependencies.
+
+3) Once dependencies are installed, run ```npm run dev``` and either control-click **Local: ** http://localhost:5173/ or copy and paste that link into a browser.
