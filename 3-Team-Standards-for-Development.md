@@ -12,7 +12,7 @@ Code will be indented two spaces and should be easily readable and commented. Va
 
 Unit tests are implemented into the backend and test the functionality of features such as authentication, favorites, pet and shelter CRUD operations, and user registration and login. 
 
-To test, navigate to paw-match-app\backend and run ```npm test```.
+To test, run ```npm test``` from anywhere in ```paw-match-app```.
 
 **Branching & Release**
 
