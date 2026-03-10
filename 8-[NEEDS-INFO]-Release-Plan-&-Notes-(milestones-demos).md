@@ -18,6 +18,8 @@
 # Release 0.1.2
 ### 03/10/2026
 - Alpha release 
-- Role-based authentication for adopters and administrators fully implemented
+- Role-based authentication for adopters and administrators
 - Site routing fully implemented
-- 
+- Home page, register, and login pages fully implemented
+- On the adopter side, functionality for browsing and searching for pets, adding favorites, viewing shelter feed, and following local shelters (among other things) added
+- On the shelter admin side, functionality for browsing the feed and adding pets to an existing shelter (among other things) added
