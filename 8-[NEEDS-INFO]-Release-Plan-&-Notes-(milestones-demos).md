@@ -17,7 +17,7 @@
 # Release 0.1.2
 ### 03/10/2026
 - Alpha release 
-- Role-based authentication for adopters and administrators
+- Role-based authentication for adopters and administrators. Application route gated by authentication.
 - Custom tabs - conditional on user account type.
 - Site routing fully implemented, with landing page login, register, and a single page application with tabs for all of our site's functionality.
 - Home page, register, and login pages fully implemented
