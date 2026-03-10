@@ -24,3 +24,4 @@
 - Pet Profiles now supports images which are stored with Google Cloud Storage.
 - On the adopter side, functionality for browsing and searching for pets, adding favorites, viewing shelter feed, and following local shelters (among other things) added
 - On the shelter admin side, functionality for browsing the feed and adding pets to an existing shelter. Shelter admins can create a new shelter profile and create pet profiles.
+- search pet functionality using filters.
