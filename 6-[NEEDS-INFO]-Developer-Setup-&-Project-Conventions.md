@@ -55,4 +55,4 @@ Notes:
 
 2) Run ```npm install``` to install required dependencies.
 
-3) Once dependencies are installed, run ```npm run dev``` and either control-click **Local: ** http://localhost:5173/ or copy and paste that link into a browser.
+3) Once dependencies are installed, run ```npm run dev``` and either control-click Local: http://localhost:5173/ or copy and paste that link into a browser.
