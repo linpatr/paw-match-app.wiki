@@ -6,7 +6,13 @@ For synchronous communication, we meet through Teams or Zoom when necessary. The
 
 **Coding Standards**
 
+Code will be indented two spaces and should be easily readable and commented. Variable and function names should describe their purpose as a glance.
+
 **Testing Plan & How to Run Tests**
+
+Unit tests are implemented into the backend and test the functionality of features such as authentication, favorites, pet and shelter CRUD operations, and user registration and login. 
+
+To test, navigate to paw-match-app\backend and run ```npm test```.
 
 **Branching & Release**
 
