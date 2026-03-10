@@ -3,7 +3,7 @@
 ### 01/29/2026
 - API endpoints created and implemented with express server for creating and updating pet profiles.
 - Shelters and Pets tables created in SQL database.
-- API and database communication successfully implemented.
+- API and database communication successfully implemented through an express server.
 - Testing launched to ensure an accurate and reliable connection between the server and database via endpoints.
 
 # Release 0.1.1
@@ -14,7 +14,6 @@
 - Initial implementation with react-router-dom routes to add frame/skeleton for site routing
 - Added service functionality to communicate with express backend to fetch sample data
 - Initial implementation of the structure of the database based on the ERD
-
 # Release 0.1.2
 ### 03/10/2026
 - Alpha release 
